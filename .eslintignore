@@ -1,0 +1,9 @@
+dist
+build
+node_modules
+coverage
+.vite
+*.config.js
+*.config.ts
+public
+scripts

@@ -1,0 +1,293 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug React App",
+      "type": "node",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "env": {
+        "NODE_ENV": "development",
+        "NODE_OPTIONS": "--inspect=0.0.0.0:9229"
+      },
+      "port": 9229,
+      "presentation": {
+        "hidden": false,
+        "group": "EduConnect",
+        "order": 1
+      }
+    },
+    {
+      "name": "Debug Tests (Jest)",
+      "type": "node",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "test:watch"],
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "env": {
+        "NODE_ENV": "test",
+        "NODE_OPTIONS": "--inspect=0.0.0.0:9230"
+      },
+      "port": 9230,
+      "presentation": {
+        "hidden": false,
+        "group": "EduConnect",
+        "order": 2
+      }
+    },
+    {
+      "name": "Debug E2E Tests (Playwright)",
+      "type": "node",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["playwright", "test", "--debug"],
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "env": {
+        "NODE_ENV": "test",
+        "PWDEBUG": "1"
+      },
+      "presentation": {
+        "hidden": false,
+        "group": "EduConnect",
+        "order": 3
+      }
+    },
+    {
+      "name": "Debug E2E Tests (Cypress)",
+      "type": "node",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "test:e2e:debug"],
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "env": {
+        "NODE_ENV": "test"
+      },
+      "presentation": {
+        "hidden": false,
+        "group": "EduConnect",
+        "order": 4
+      }
+    },
+    {
+      "name": "Debug Storybook",
+      "type": "node",
+      "request": "launch",
+      "cwd": "${workspaceFolder}",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "storybook"],
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "env": {
+        "NODE_ENV": "development"
+      },
+      "presentation": {
+        "hidden": false,
+        "group": "EduConnect",
+        "order": 5
+      }
+    },
+    {
+      "name": "Debug Micro-Frontend (Auth)",
+      "type": "node",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/src/micro-frontends/auth",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "env": {
+        "NODE_ENV": "development",
+        "PORT": "3001"
+      },
+      "presentation": {
+        "hidden": false,
+        "group": "Micro-Frontends",
+        "order": 1
+      }
+    },
+    {
+      "name": "Debug Micro-Frontend (Dashboard)",
+      "type": "node",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/src/micro-frontends/dashboard",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "env": {
+        "NODE_ENV": "development",
+        "PORT": "3002"
+      },
+      "presentation": {
+        "hidden": false,
+        "group": "Micro-Frontends",
+        "order": 2
+      }
+    },
+    {
+      "name": "Debug Micro-Frontend (Classroom)",
+      "type": "node",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/src/micro-frontends/classroom",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "env": {
+        "NODE_ENV": "development",
+        "PORT": "3003"
+      },
+      "presentation": {
+        "hidden": false,
+        "group": "Micro-Frontends",
+        "order": 3
+      }
+    },
+    {
+      "name": "Debug Micro-Frontend (Assignments)",
+      "type": "node",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/src/micro-frontends/assignments",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "env": {
+        "NODE_ENV": "development",
+        "PORT": "3004"
+      },
+      "presentation": {
+        "hidden": false,
+        "group": "Micro-Frontends",
+        "order": 4
+      }
+    },
+    {
+      "name": "Debug Micro-Frontend (Resources)",
+      "type": "node",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/src/micro-frontends/resources",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "env": {
+        "NODE_ENV": "development",
+        "PORT": "3005"
+      },
+      "presentation": {
+        "hidden": false,
+        "group": "Micro-Frontends",
+        "order": 5
+      }
+    },
+    {
+      "name": "Debug Micro-Frontend (Analytics)",
+      "type": "node",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/src/micro-frontends/analytics",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "env": {
+        "NODE_ENV": "development",
+        "PORT": "3006"
+      },
+      "presentation": {
+        "hidden": false,
+        "group": "Micro-Frontends",
+        "order": 6
+      }
+    },
+    {
+      "name": "Attach to Chrome",
+      "type": "chrome",
+      "request": "attach",
+      "port": 9222,
+      "webRoot": "${workspaceFolder}",
+      "url": "http://localhost:3000",
+      "timeout": 30000,
+      "presentation": {
+        "hidden": false,
+        "group": "Browser Debugging",
+        "order": 1
+      }
+    },
+    {
+      "name": "Attach to Firefox",
+      "type": "firefox",
+      "request": "attach",
+      "port": 6000,
+      "webRoot": "${workspaceFolder}",
+      "url": "http://localhost:3000",
+      "timeout": 30000,
+      "presentation": {
+        "hidden": false,
+        "group": "Browser Debugging",
+        "order": 2
+      }
+    },
+    {
+      "name": "Attach to Edge",
+      "type": "msedge",
+      "request": "attach",
+      "port": 9222,
+      "webRoot": "${workspaceFolder}",
+      "url": "http://localhost:3000",
+      "timeout": 30000,
+      "presentation": {
+        "hidden": false,
+        "group": "Browser Debugging",
+        "order": 3
+      }
+    }
+  ],
+  "compounds": [
+    {
+      "name": "Launch All Micro-Frontends",
+      "configurations": [
+        "Debug Micro-Frontend (Auth)",
+        "Debug Micro-Frontend (Dashboard)",
+        "Debug Micro-Frontend (Classroom)",
+        "Debug Micro-Frontend (Assignments)",
+        "Debug Micro-Frontend (Resources)",
+        "Debug Micro-Frontend (Analytics)"
+      ],
+      "stopAll": true,
+      "presentation": {
+        "hidden": false,
+        "group": "Compounds",
+        "order": 1
+      }
+    },
+    {
+      "name": "Launch Main App + All Micro-Frontends",
+      "configurations": [
+        "Debug React App",
+        "Debug Micro-Frontend (Auth)",
+        "Debug Micro-Frontend (Dashboard)",
+        "Debug Micro-Frontend (Classroom)",
+        "Debug Micro-Frontend (Assignments)",
+        "Debug Micro-Frontend (Resources)",
+        "Debug Micro-Frontend (Analytics)"
+      ],
+      "stopAll": true,
+      "presentation": {
+        "hidden": false,
+        "group": "Compounds",
+        "order": 2
+      }
+    }
+  ]
+}
