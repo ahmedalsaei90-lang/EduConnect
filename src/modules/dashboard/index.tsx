@@ -1,10 +1,11 @@
-import { Routes, Route } from 'react-router-dom';
+import { Route, Routes } from 'react-router-dom';
 
-// Placeholder component for Dashboard module
+import DashboardHome from './components/DashboardHome';
+
 function DashboardModule() {
   return (
     <Routes>
-      <Route path="/" element={<div className="card">Dashboard Module - To be implemented</div>} />
+      <Route path="/" element={<DashboardHome />} />
     </Routes>
   );
 }
