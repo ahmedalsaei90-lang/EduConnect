@@ -159,21 +159,53 @@ export default defineConfig(({ mode }) => {
     },
     build: {
       target: 'esnext',
-      modulePreload: false,
+      modulePreload: {
+        polyfill: true,
+      },
       minify: mode === 'production' ? 'esbuild' : false,
       cssCodeSplit: true,
-      sourcemap: mode === 'development',
+      sourcemap: mode === 'production' ? 'hidden' : true,
       rollupOptions: {
         output: {
-          manualChunks: {
-            'react-vendor': ['react', 'react-dom', 'react-router-dom'],
-            'redux-vendor': ['@reduxjs/toolkit', 'react-redux'],
-            'ui-vendor': ['@headlessui/react', '@heroicons/react', 'framer-motion'],
-            'supabase-vendor': ['@supabase/supabase-js'],
+          manualChunks: (id) => {
+            // Vendor chunks
+            if (id.includes('node_modules')) {
+              if (
+                id.includes('react') ||
+                id.includes('react-dom') ||
+                id.includes('react-router')
+              ) {
+                return 'react-vendor';
+              }
+              if (id.includes('redux') || id.includes('@reduxjs')) {
+                return 'redux-vendor';
+              }
+              if (
+                id.includes('@headlessui') ||
+                id.includes('@heroicons') ||
+                id.includes('framer-motion')
+              ) {
+                return 'ui-vendor';
+              }
+              if (id.includes('supabase')) {
+                return 'supabase-vendor';
+              }
+              return 'vendor';
+            }
+
+            // Module-based chunks
+            if (id.includes('/src/modules/')) {
+              const moduleName = id.split('/src/modules/')[1]?.split('/')[0];
+              return moduleName ? `module-${moduleName}` : undefined;
+            }
           },
+          chunkFileNames: 'assets/[name]-[hash].js',
+          entryFileNames: 'assets/[name]-[hash].js',
+          assetFileNames: 'assets/[name]-[hash].[ext]',
         },
       },
       chunkSizeWarningLimit: 1000,
+      reportCompressedSize: false, // Faster builds
     },
     optimizeDeps: {
       include: [

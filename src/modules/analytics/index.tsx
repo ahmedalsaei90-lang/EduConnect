@@ -1,10 +1,12 @@
-import { Routes, Route } from 'react-router-dom';
+import { Navigate, Route, Routes } from 'react-router-dom';
 
-// Placeholder component for Analytics module
+import AnalyticsDashboard from './components/AnalyticsDashboard';
+
 function AnalyticsModule() {
   return (
     <Routes>
-      <Route path="/" element={<div className="card">Analytics Module - To be implemented</div>} />
+      <Route path="/" element={<AnalyticsDashboard />} />
+      <Route path="*" element={<Navigate to="/analytics" replace />} />
     </Routes>
   );
 }

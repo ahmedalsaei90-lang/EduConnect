@@ -1,10 +1,18 @@
-import { Routes, Route } from 'react-router-dom';
+import { Navigate, Route, Routes } from 'react-router-dom';
 
-// Placeholder component for Classroom module
+import ClassroomDetail from './components/ClassroomDetail';
+import ClassroomList from './components/ClassroomList';
+import CreateClassroom from './components/CreateClassroom';
+import LiveClassInterface from './components/LiveClassInterface';
+
 function ClassroomModule() {
   return (
     <Routes>
-      <Route path="/" element={<div className="card">Classroom Module - To be implemented</div>} />
+      <Route path="/" element={<ClassroomList />} />
+      <Route path="/create" element={<CreateClassroom />} />
+      <Route path="/:id" element={<ClassroomDetail />} />
+      <Route path="/:id/live" element={<LiveClassInterface />} />
+      <Route path="*" element={<Navigate to="/classroom" replace />} />
     </Routes>
   );
 }

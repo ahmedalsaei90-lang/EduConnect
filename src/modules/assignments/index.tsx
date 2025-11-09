@@ -1,10 +1,16 @@
-import { Routes, Route } from 'react-router-dom';
+import { Navigate, Route, Routes } from 'react-router-dom';
 
-// Placeholder component for Assignments module
+import AssignmentDetail from './components/AssignmentDetail';
+import AssignmentList from './components/AssignmentList';
+import CreateAssignment from './components/CreateAssignment';
+
 function AssignmentsModule() {
   return (
     <Routes>
-      <Route path="/" element={<div className="card">Assignments Module - To be implemented</div>} />
+      <Route path="/" element={<AssignmentList />} />
+      <Route path="/create" element={<CreateAssignment />} />
+      <Route path="/:id" element={<AssignmentDetail />} />
+      <Route path="*" element={<Navigate to="/assignments" replace />} />
     </Routes>
   );
 }

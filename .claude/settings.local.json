@@ -17,7 +17,14 @@
       "Bash(npm run type-check:*)",
       "Bash(node scripts/generate-pwa-icons.js:*)",
       "Bash(npm run lint:*)",
-      "Bash(npm run lint:fix:*)"
+      "Bash(npm run lint:fix:*)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(taskkill:*)",
+      "Bash(cmd //c \"taskkill //PID 126512 //F\")",
+      "Bash(powershell \"Stop-Process -Id 126512 -Force\")",
+      "Bash(npm run dev:*)",
+      "Bash(git remote add:*)"
     ],
     "deny": [],
     "ask": []
