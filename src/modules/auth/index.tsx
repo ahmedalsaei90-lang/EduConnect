@@ -1,12 +1,16 @@
-import { Routes, Route } from 'react-router-dom';
+import { Navigate, Route, Routes } from 'react-router-dom';
 
-// Placeholder component for Auth module
+import ForgotPassword from './components/ForgotPassword';
+import Login from './components/Login';
+import Signup from './components/Signup';
+
 function AuthModule() {
   return (
     <Routes>
-      <Route path="/login" element={<div>Login Page - To be implemented</div>} />
-      <Route path="/signup" element={<div>Signup Page - To be implemented</div>} />
-      <Route path="/forgot-password" element={<div>Forgot Password - To be implemented</div>} />
+      <Route path="/login" element={<Login />} />
+      <Route path="/signup" element={<Signup />} />
+      <Route path="/forgot-password" element={<ForgotPassword />} />
+      <Route path="/" element={<Navigate to="/auth/login" replace />} />
     </Routes>
   );
 }
