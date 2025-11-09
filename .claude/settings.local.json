@@ -11,7 +11,13 @@
       "Bash(git add:*)",
       "Bash(git config:*)",
       "Bash(git commit:*)",
-      "Bash(del nul)"
+      "Bash(del nul)",
+      "Bash(npm run prepare:*)",
+      "Bash(npx husky init)",
+      "Bash(npm run type-check:*)",
+      "Bash(node scripts/generate-pwa-icons.js:*)",
+      "Bash(npm run lint:*)",
+      "Bash(npm run lint:fix:*)"
     ],
     "deny": [],
     "ask": []

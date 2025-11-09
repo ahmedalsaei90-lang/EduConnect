@@ -1,48 +1,13 @@
-PS C:\EduConnect> npm install
-npm warn deprecated @humanwhocodes/config-array@0.13.0: Use @eslint/config-array instead
-npm warn deprecated @humanwhocodes/object-schema@2.0.3: Use @eslint/object-schema instead
-npm warn deprecated @storybook/testing-library@0.2.2: In Storybook 8, this package functionality has been integrated to a new package called @storybook/test, which uses Vitest APIs for an improved experience. When upgrading to Storybook 8 with 'npx storybook@latest upgrade', you will get prompted and will get an automigration for the new package. Please migrate when you can.
-npm warn deprecated rimraf@2.6.3: Rimraf versions prior to v4 are no longer supported
-npm warn deprecated rimraf@2.7.1: Rimraf versions prior to v4 are no longer supported
-npm warn deprecated eslint@8.57.1: This version is no longer supported. Please see https://eslint.org/version-support for other options.
-
-> educonnect@1.0.0 postinstall
-> node scripts/postinstall.js || exit 0
-
-📦 Running post-install setup...
-✅ Node.js version check passed
-file:///C:/EduConnect/scripts/postinstall.js:26
-const fs = require('fs');
-           ^
-
-ReferenceError: require is not defined in ES module scope, you can use import instead
-This file is being treated as an ES module because it has a '.js' file extension and 'C:\EduConnect\package.json' contains "type": "module". To treat it as a CommonJS script, rename it to use the '.cjs' file extension.
-    at file:///C:/EduConnect/scripts/postinstall.js:26:12
-    at ModuleJob.run (node:internal/modules/esm/module_job:263:25)
-    at async ModuleLoader.import (node:internal/modules/esm/loader:540:24)
-    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5)
-
-Node.js v20.19.4
-
-> educonnect@1.0.0 prepare
-> node -e "try { require('husky').install() } catch (e) {if (e.code !== 'MODULE_NOT_FOUND') throw e}"
-
-[eval]:1
-try { require('husky').install() } catch (e) {if (e.code !== 'MODULE_NOT_FOUND') throw e}
-                                                                                 ^
-
-TypeError: require(...).install is not a function
-    at [eval]:1:24
-    at runScriptInThisContext (node:internal/vm:209:10)
-    at node:internal/process/execution:118:14
-    at [eval]-wrapper:6:24
-    at runScript (node:internal/process/execution:101:62)
-    at evalScript (node:internal/process/execution:133:3)
-    at node:internal/main/eval_string:51:3
-
-Node.js v20.19.4
-npm error code 1
-npm error path C:\EduConnect
-npm error command failed
-npm error command C:\Windows\System32\cmd.exe /d /s /c node -e "try { require('husky').install() } catch (e) {if (e.code !== 'MODULE_NOT_FOUND') throw e}"
-npm error A complete log of this run can be found in: C:\Users\ahmed\AppData\Local\npm-cache\_logs\2025-11-08T20_16_34_344Z-debug-0.log
+installHook.js:1 Store does not have a valid reducer. Make sure the argument passed to combineReducers is an object whose values are reducers.
+overrideMethod @ installHook.js:1
+installHook.js:1 ⚠️ React Router Future Flag Warning: React Router will begin wrapping state updates in `React.startTransition` in v7. You can use the `v7_startTransition` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_starttransition. Error Component Stack
+    at BrowserRouter (react-router-dom.js?v=b2369be9:5247:5)
+    at Provider (react-redux.js?v=b2369be9:923:11)
+overrideMethod @ installHook.js:1
+installHook.js:1 ⚠️ React Router Future Flag Warning: Relative route resolution within Splat routes is changing in v7. You can use the `v7_relativeSplatPath` future flag to opt-in early. For more information, see https://reactrouter.com/v6/upgrading/future#v7_relativesplatpath. Error Component Stack
+    at BrowserRouter (react-router-dom.js?v=b2369be9:5247:5)
+    at Provider (react-redux.js?v=b2369be9:923:11)
+overrideMethod @ installHook.js:1
+dashboard:1 Error while trying to use the following icon from the Manifest: http://localhost:3000/pwa-192x192.png (Download error or resource isn't a valid image)
+workbox-47da91e0.js:44 workbox Precaching 1 file. 1 file is already cached.
+workbox-47da91e0.js:44 workbox During precaching cleanup, 1 cached request was deleted.

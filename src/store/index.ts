@@ -1,13 +1,16 @@
 import { configureStore } from '@reduxjs/toolkit';
 import { TypedUseSelectorHook, useDispatch, useSelector } from 'react-redux';
 
-// Import slices (to be created)
+import appReducer from './slices/appSlice';
+
+// Import additional slices (to be created)
 // import authReducer from './slices/authSlice';
 // import userReducer from './slices/userSlice';
 // import classroomReducer from './slices/classroomSlice';
 
 export const store = configureStore({
   reducer: {
+    app: appReducer,
     // auth: authReducer,
     // user: userReducer,
     // classroom: classroomReducer,

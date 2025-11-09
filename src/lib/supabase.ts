@@ -61,7 +61,7 @@ export const auth = {
 // Helper functions for real-time subscriptions
 export const subscribeToChannel = (
   channel: string,
-  callback: (payload: any) => void
+  callback: (payload: unknown) => void
 ) => {
   return supabase
     .channel(channel)

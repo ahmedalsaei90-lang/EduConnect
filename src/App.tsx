@@ -1,7 +1,8 @@
-import { Routes, Route, Navigate } from 'react-router-dom';
 import { Suspense, lazy } from 'react';
-import Shell from './components/Shell';
+import { Routes, Route, Navigate } from 'react-router-dom';
+
 import LoadingSpinner from './components/common/LoadingSpinner';
+import Shell from './components/Shell';
 
 // Lazy load modules for code splitting
 const AuthModule = lazy(() => import('./modules/auth'));
